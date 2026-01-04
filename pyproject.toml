@@ -8,3 +8,6 @@ dependencies = [
     "dbt-core>=1.11.2",
     "dbt-snowflake>=1.11.0",
 ]
+
+
+
